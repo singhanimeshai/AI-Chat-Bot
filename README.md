@@ -8,7 +8,8 @@ The application runs entirely on your local machine, allowing users to interact 
 
 ## 📸 Application Preview
 
-![AI Chatbot UI](assets/chatbot-ui.png)
+![AI Chatbot UI](![Uploading image.png…]()
+)
 
 *The chatbot interface powered by Llama 3.2 running locally through Ollama.*
 
